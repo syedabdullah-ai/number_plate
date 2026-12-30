@@ -2,6 +2,7 @@
 from io import BytesIO
 from pathlib import Path
 import warnings
+import os
 
 from PIL import Image, ImageOps, UnidentifiedImageError
 
@@ -32,6 +33,8 @@ def load_detector(checkpoint):
     path = Path(checkpoint).resolve()
     if not path.is_file():
         raise FileNotFoundError("The bundled best.pt checkpoint is missing.")
+    os.environ["YOLO_OFFLINE"] = "true"
+    os.environ["YOLO_AUTOINSTALL"] = "false"
     from ultralytics import YOLO
     return YOLO(str(path), task="detect")
 
