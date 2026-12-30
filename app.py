@@ -44,7 +44,7 @@ st.markdown("""
 [data-testid="stTabs"] [role="tab"]{font-weight:700;}
 [data-testid="stButton"] button[kind="primary"]{min-height:2.8rem;font-weight:800;}
 [data-testid="stSidebar"]{border-right:1px solid #243c4f;}
-@media(max-width:720px){.block-container{padding:1rem .8rem 1.6rem;}.plate-shell{border-radius:17px;padding:1.25rem;}.plate-shell::after{display:none;}
+@media(max-width:720px){.block-container{padding:4rem .8rem 1.6rem;}.plate-shell{border-radius:17px;padding:1.25rem;}.plate-shell::after{display:none;}
 [data-testid="stMetric"]{min-height:90px;padding:.7rem}.plate-copy{font-size:.9rem;}}
 </style>
 <div class="plate-shell">
